@@ -6,6 +6,9 @@
 ![image](https://github.com/user-attachments/assets/91066718-606b-45e3-9471-4e3b7cbe112d)
 4.git commit
 ![image](https://github.com/user-attachments/assets/b6cac4c5-3204-4c2e-b632-2cb31d25f2fe)
+5.git log
+![image](https://github.com/user-attachments/assets/208a6bad-bcc7-48b6-9fd2-0f83f06e4075)
+
 
 
 
