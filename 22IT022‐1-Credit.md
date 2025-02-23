@@ -8,6 +8,9 @@
 ![image](https://github.com/user-attachments/assets/b6cac4c5-3204-4c2e-b632-2cb31d25f2fe)
 5.git log
 ![image](https://github.com/user-attachments/assets/208a6bad-bcc7-48b6-9fd2-0f83f06e4075)
+6.git remote,branch
+![image](https://github.com/user-attachments/assets/82ce00dc-512d-4e23-8707-a5f7b5e18195)
+
 
 
 
