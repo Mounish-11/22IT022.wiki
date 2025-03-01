@@ -9,6 +9,11 @@ Docker:
 ![{9566F0B9-08E0-434E-AC8D-57DC8F9BBF91}](https://github.com/user-attachments/assets/83dab2bf-ac2c-4582-bc08-10bd42178329)
 5.docker run hello-world
 ![{CFCBEEEF-F838-48C9-9DC5-7A4DE4275B0B}](https://github.com/user-attachments/assets/c7c5510c-d5cb-4170-9a94-82edb013b608)
+6.docker container ls
+![{D1505F16-CA76-42C6-879F-5F75655CCB49}](https://github.com/user-attachments/assets/b98dbbd2-a25c-46e6-a759-c25f83aacc1f)
+7.docker ps -a
+![{307BA434-2541-4293-971B-D6685844E297}](https://github.com/user-attachments/assets/d3c8667a-3fd4-48ff-a0ad-049160ca93f9)
+8.docker pull docker/getting started
 
 
 
