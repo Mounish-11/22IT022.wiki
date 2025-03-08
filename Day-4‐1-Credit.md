@@ -8,6 +8,9 @@
 ![image](https://github.com/user-attachments/assets/3696920c-8112-4660-8d15-7c17f0139540)
 5.Created and update docker-pipeline.yml
 ![image](https://github.com/user-attachments/assets/2dfbb42e-71a3-4c9b-8e5b-a035910536d2)
+6.created and update docver login and images
+![image](https://github.com/user-attachments/assets/6e7440a2-5774-4271-9cbe-1f5795795f72)
+
 
 
 
