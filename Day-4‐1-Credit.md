@@ -6,5 +6,8 @@
 ![image](https://github.com/user-attachments/assets/f27920ac-4015-4d6e-a19a-c39c2809d249)
 4.hello-world.yml created
 ![image](https://github.com/user-attachments/assets/3696920c-8112-4660-8d15-7c17f0139540)
+5.Created and update docker-pipeline.yml
+![image](https://github.com/user-attachments/assets/2dfbb42e-71a3-4c9b-8e5b-a035910536d2)
+
 
 
